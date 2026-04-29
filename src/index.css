@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-ink-900 text-parchment font-sans antialiased;
+  }
+}
+
+@layer utilities {
+  .grain {
+    background-image:
+      radial-gradient(at 20% 30%, rgba(200, 150, 74, 0.04) 0, transparent 40%),
+      radial-gradient(at 80% 70%, rgba(155, 90, 106, 0.03) 0, transparent 40%);
+  }
+  .scroll-area::-webkit-scrollbar {
+    width: 6px;
+  }
+  .scroll-area::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scroll-area::-webkit-scrollbar-thumb {
+    background: rgba(200, 150, 74, 0.2);
+    border-radius: 3px;
+  }
+  .scroll-area::-webkit-scrollbar-thumb:hover {
+    background: rgba(200, 150, 74, 0.4);
+  }
+}
+
+::selection {
+  background: rgba(200, 150, 74, 0.4);
+  color: #fff;
+}
+
+/* Antd theming overrides — match the dark library aesthetic */
+.ant-modal-content {
+  background-color: #1a1612 !important;
+  border: 1px solid #3a3530 !important;
+}
+.ant-modal-header {
+  background-color: #1a1612 !important;
+  border-bottom: 1px solid #2a241c !important;
+}
+.ant-modal-title,
+.ant-modal-body {
+  color: #e8dcc4 !important;
+}
+.ant-modal-close {
+  color: #a89880 !important;
+}
+.ant-input,
+.ant-input-affix-wrapper {
+  background-color: #221d16 !important;
+  border-color: #2a241c !important;
+  color: #e8dcc4 !important;
+}
+.ant-input::placeholder {
+  color: #6b5e4a !important;
+}
+.ant-input-affix-wrapper:hover,
+.ant-input-affix-wrapper:focus,
+.ant-input-affix-wrapper-focused {
+  border-color: #c8964a !important;
+}
+.ant-segmented {
+  background-color: transparent !important;
+  border: 1px solid #2a241c !important;
+}
+.ant-segmented-item {
+  color: #a89880 !important;
+}
+.ant-segmented-item-selected {
+  background-color: #c8964a !important;
+  color: #1a1612 !important;
+}
